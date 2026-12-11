@@ -1,5 +1,5 @@
 # Hi, I’m **Cipriano** 👋
-- 🎓 MSc Data Science and Artificial Intelligence | BSc in Psychology
+- 🎓 MSc Data Science and Artificial Intelligence 
 - 👾 Data Analytics | Data Engineering | Machine Learning 
 - 🦾 Building projects across **predictive modelling**, **data pipelines**, and **statistical inference**
 - 📫 Let's Connect:
