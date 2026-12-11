@@ -1,8 +1,7 @@
 # Hi, I’m **Cipriano** 👋
-- 🎓 MSc Data Science and Artificial Intelligence
-- 👾 Data Analyst → Data Scientist → ML Engineer 
-- 🧠 Background in Psychology
-- 🦾 Building projects at the intersection of **cognitive neuroscience**, **machine learning**, and **data analysis**
+- 🎓 MSc Data Science and Artificial Intelligence | BSc in Psychology
+- 👾 Data Analytics | Data Engineering | Machine Learning 
+- 🦾 Building projects across **predictive modelling**, **data pipelines**, and **statistical inference**
 - 📫 Let's Connect:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cipriano-sebastiao)
 [![Email](https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ciprianogertrudes@gmail.com)
